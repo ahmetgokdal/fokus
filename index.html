@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KabiNet+ | Çalışma alanı yönetimi ve rehberlik sistemi</title>
-<meta name="claude:search" content="KabiNet+ tanıtım sitesi: kamera destekli çalışma kabini takibi ve öğrenci rehberlik sistemini anlatan, Türkçe bir ürün web sitesi. Ziyaretçi özellikleri, kurulum adımlarını, örnek raporu ve sık sorulan soruları inceler, demo talep formu doldurur. Beyaz zemin, koyu yazı ve sarı vurgularla, canlı panel ve telefon bildirimi çizimleri içeren bir SaaS açılış sayfası.">
+<meta name="claude:search" content="KabiNet+ tanıtım sitesi: kamera destekli çalışma kabini takibi ve öğrenci rehberlik sistemini anlatan, Türkçe bir ürün web sitesi. Ziyaretçi özellikleri, kurulum adımlarını, örnek raporu ve sık sorulan soruları inceler, demo talep formu doldurur, yönetim paneline giriş bağlantılarını bulur. Beyaz zemin, koyu yazı ve sarı vurgularla, canlı panel ve telefon bildirimi çizimleri içeren bir SaaS açılış sayfası.">
 <meta name="description" content="KabiNet+, etüt merkezleri ve çalışma salonları için kamera destekli kabin takibi, otomatik oturum kaydı, Telegram veli bildirimleri, PDF raporlar ve kişisel motivasyon mesajlarıyla rehberlik sunan yönetim sistemidir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,8 +39,11 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .links{display:flex;gap:22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .links a{text-decoration:none;font-weight:600;font-size:15px;color:var(--slate);white-space:nowrap;padding:8px 0}
 .links a:hover{color:var(--ink)}
-.nav .btn{min-height:42px;padding:0 18px;flex:none}
-@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+.nav .btn{min-height:42px;padding:0 18px;flex:none}.nav .login{margin-left:-8px}
+.go{display:inline-flex;align-items:center;gap:6px;font-weight:700;margin-top:4px;text-underline-offset:4px}
+.go::after{content:"→"}
+@media(max-width:860px){.links{display:none}.nav .login{margin-left:auto}}
+@media(max-width:420px){.nav .btn.y{display:none}}
 
 /* hero */
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(32px,4vw,56px)}
@@ -199,6 +202,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <a href="#kimler">Kimler için</a>
       <a href="#sss">SSS</a>
     </nav>
+    <a class="btn o login" href="https://kabinet.matematikhocam.net/admin" rel="noopener">Panele giriş</a>
     <a class="btn y" href="#iletisim">Demo talep et</a>
   </div>
 </header>
@@ -247,6 +251,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <span class="tag">KabiNet+ Çalışma Alanı Yönetimi</span>
       <h2>Kâğıt çizelgeye ve tahmine gerek kalmaz. Her dakika kayıt altında.</h2>
       <p class="lead">Her kabine yerleştirilen küçük bir ESP32 kamera, hareketi ve ışığı 10 saniyede bir kontrol eder. Sistem öğrencinin çalışmaya başladığı ve bıraktığı anı kendisi tespit eder. Oturumu kaydeder ve panele canlı yansıtır.</p>
+      <a class="go" href="https://kabinet.matematikhocam.net/admin" rel="noopener">KabiNet+ yönetim paneline giriş</a>
       <div class="rep" style="margin-top:32px" aria-label="Örnek haftalık rapor">
         <h3>Haftalık çalışma raporu <small>Örnek öğrenci · örnek veri</small></h3>
         <div class="big">
@@ -267,6 +272,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <span class="tag">KabiNet+ Rehberlik Sistemi</span>
       <h2>Takip eden değil, yanında olan bir sistem.</h2>
       <p class="lead">Rehberlik modülü çalışma verisini öğrenciye, veliye ve rehber öğretmene anlamlı mesajlara dönüştürür. Öğrenci erken geldiğinde tebrik edilir, uzun çalıştığında mola hatırlatılır, gece geç saatte dinlenmeye davet edilir. Aynı mesaj sık tekrarlanmaz, bildirimler bunaltmaz.</p>
+      <a class="go" href="https://panel.matematikhocam.net/admin.html" rel="noopener" style="color:#ffd84a">Rehberlik paneline giriş</a>
       <div class="feats" id="feats2" style="margin-top:36px"></div>
       <ul class="events" id="events"></ul>
     </div>
@@ -344,7 +350,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <div class="w fgrid">
     <a class="logo" href="#top">KabiNet<i>+</i> <small style="color:#a9b4bf">fokus</small></a>
     <nav aria-label="Alt menü">
-      <a href="#calisma-alani">Çalışma alanı</a><a href="#rehberlik">Rehberlik</a><a href="#nasil">Kurulum</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+      <a href="#calisma-alani">Çalışma alanı</a><a href="#rehberlik">Rehberlik</a><a href="#nasil">Kurulum</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a><a href="https://kabinet.matematikhocam.net/admin" rel="noopener">KabiNet+ paneli</a><a href="https://panel.matematikhocam.net/admin.html" rel="noopener">Rehberlik paneli</a>
     </nav>
     <span>© <span id="yil"></span> fokus KabiNet+. Tüm hakları saklıdır.</span>
   </div>
